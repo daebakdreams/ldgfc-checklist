@@ -815,6 +815,65 @@
 #tabMinutes .mt-confirm-btns button{height:40px;border-radius:11px;font-size:12.5px;font-weight:900;border:1.5px solid var(--line2);background:#fff;color:var(--sub);}
 #tabMinutes .mt-confirm-btns button.yes{background:#DC2626;border-color:#DC2626;color:#fff;}
 #tabMinutes .mt-confirm-btns button[disabled]{opacity:.55;}
+/* 송도 3탭 피드백 v1 */
+#tabMinutes .mt-fbsec{margin-top:16px;padding:12px 11px 12px;border-radius:18px;border:1.5px solid var(--gold);
+  background:linear-gradient(180deg,#FFF8E1 0,#FFFFFF 76px);}
+#tabMinutes .mt-fbhead{display:flex;align-items:center;gap:6px;margin-bottom:9px;}
+#tabMinutes .mt-fbhead h4{margin:0;flex:1;min-width:0;font-size:13.5px;font-weight:900;color:var(--navy);letter-spacing:-.02em;line-height:1.3;}
+#tabMinutes .mt-fbcount{flex:0 0 auto;font-size:11px;font-weight:900;color:var(--gold-deep);background:var(--gold-soft);
+  border:1.5px solid var(--gold);border-radius:999px;padding:3px 9px;line-height:1.2;white-space:nowrap;font-variant-numeric:tabular-nums;}
+#tabMinutes .mt-fbcount.zero{color:var(--muted);background:var(--soft);border-color:var(--line2);}
+#tabMinutes .mt-fbpicks{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px;}
+#tabMinutes .mt-fbpick{height:38px;border-radius:11px;border:1.5px solid var(--line2);background:#fff;
+  font-size:12.5px;font-weight:800;color:var(--sub);letter-spacing:-.01em;white-space:nowrap;transition:background .15s,color .15s,border-color .15s;}
+#tabMinutes .mt-fbpick[data-fb-role="ceo"].on{background:var(--navy);border-color:var(--navy);color:var(--gold);font-weight:900;}
+#tabMinutes .mt-fbpick[data-fb-role="head"].on{background:var(--orange);border-color:var(--orange);color:#fff;font-weight:900;}
+#tabMinutes .mt-fbpick[data-fb-role="other"].on{background:var(--navy3);border-color:var(--navy3);color:#fff;font-weight:900;}
+#tabMinutes .mt-fbpick:active{transform:scale(.97);}
+#tabMinutes .mt-fbname{height:42px;margin-top:6px;font-size:14px;font-weight:700;}
+#tabMinutes .mt-fbta{min-height:72px;margin-top:7px;font-size:13.5px;line-height:1.5;}
+#tabMinutes .mt-fbrow{display:grid;grid-template-columns:1fr 1.12fr;gap:6px;margin-top:7px;}
+#tabMinutes .mt-fback{height:46px;border-radius:13px;background:var(--green-soft);border:1.5px solid var(--green-line);color:var(--green-deep);
+  font-size:13px;font-weight:900;letter-spacing:-.02em;white-space:nowrap;}
+#tabMinutes .mt-fbsend{height:46px;border-radius:13px;background:var(--navy);color:#fff;font-size:13.5px;font-weight:900;letter-spacing:-.02em;white-space:nowrap;}
+#tabMinutes .mt-fback:active,#tabMinutes .mt-fbsend:active{transform:scale(.98);}
+#tabMinutes .mt-fbrow button[disabled]{opacity:.55;}
+#tabMinutes .mt-fbmsg{margin-top:8px;padding:8px 10px;border-radius:11px;font-size:11.5px;font-weight:700;line-height:1.45;
+  color:var(--sub);background:var(--soft);border:1.5px solid var(--line);word-break:break-word;}
+#tabMinutes .mt-fbmsg.err{background:#FEF2F2;border-color:#FCA5A5;color:#991B1B;}
+#tabMinutes .mt-fbmsg.ok{background:var(--green-soft);border-color:var(--green-line);color:var(--green-deep);}
+#tabMinutes .mt-facks{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;}
+#tabMinutes .mt-fackchip{display:inline-flex;align-items:center;gap:5px;max-width:100%;height:30px;padding:0 4px 0 10px;border-radius:999px;
+  font-size:11px;font-weight:900;background:var(--navy);border:1.5px solid var(--navy);color:var(--gold);white-space:nowrap;}
+#tabMinutes .mt-fackchip.head{background:var(--orange-soft);border-color:#FFC7B5;color:var(--orange-deep);}
+#tabMinutes .mt-fackchip.other{background:var(--gold-soft);border-color:var(--gold);color:var(--gold-deep);}
+#tabMinutes .mt-fackchip .lbl{min-width:0;max-width:130px;overflow:hidden;text-overflow:ellipsis;}
+#tabMinutes .mt-fackchip .tm{font-size:10px;font-weight:700;opacity:.82;font-variant-numeric:tabular-nums;}
+#tabMinutes .mt-fbx{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.86);color:var(--navy);
+  font-size:10.5px;font-weight:900;line-height:1;display:inline-flex;align-items:center;justify-content:center;}
+#tabMinutes .mt-fblist{display:flex;flex-direction:column;gap:7px;margin-top:10px;}
+#tabMinutes .mt-fbempty{padding:11px 10px;border-radius:12px;background:#fff;border:1.5px dashed var(--line2);
+  text-align:center;font-size:11.5px;font-weight:700;color:var(--muted);line-height:1.45;}
+#tabMinutes .mt-fbitem{padding:9px 9px 10px 11px;border-radius:13px;background:#fff;border:1.5px solid var(--line);
+  border-left-width:4px;box-shadow:0 1px 3px rgba(11,22,44,.05);}
+#tabMinutes .mt-fbitem.ceo{border-left-color:var(--gold);}
+#tabMinutes .mt-fbitem.head{border-left-color:var(--orange);}
+#tabMinutes .mt-fbitem.other{border-left-color:var(--navy3);}
+#tabMinutes .mt-fbitem-top{display:flex;align-items:center;gap:6px;}
+#tabMinutes .mt-fbauth{display:inline-block;height:22px;line-height:22px;padding:0 8px;border-radius:7px;font-size:10.5px;font-weight:900;
+  letter-spacing:.01em;white-space:nowrap;max-width:108px;overflow:hidden;text-overflow:ellipsis;}
+#tabMinutes .mt-fbauth.ceo{background:var(--navy);color:var(--gold);}
+#tabMinutes .mt-fbauth.head{background:var(--orange);color:#fff;}
+#tabMinutes .mt-fbauth.other{background:var(--navy-soft);color:var(--navy);border:1.5px solid var(--line2);line-height:19px;}
+#tabMinutes .mt-fbtime{margin-left:auto;font-size:10.5px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;}
+#tabMinutes .mt-fbdel{flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:#fff;border:1.5px solid var(--line2);color:#9AA8BC;
+  font-size:11px;font-weight:900;display:inline-flex;align-items:center;justify-content:center;}
+#tabMinutes .mt-fbdel:active{background:#FEE2E2;color:#B91C1C;border-color:#FCA5A5;}
+#tabMinutes .mt-fbtext{margin-top:5px;font-size:13px;font-weight:700;color:var(--ink);line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;}
+#tabMinutes .mt-rc-meta .mt-rc-fb{display:inline-flex;align-items:center;height:21px;padding:0 8px;border-radius:999px;font-size:10.5px;
+  font-weight:900;white-space:nowrap;letter-spacing:-.01em;gap:0;}
+#tabMinutes .mt-rc-meta .mt-rc-fb.cmt{background:var(--gold-soft);color:var(--gold-deep);border:1.5px solid var(--gold);}
+#tabMinutes .mt-rc-meta .mt-rc-fb.ack{background:var(--green-soft);color:var(--green-deep);border:1.5px solid var(--green-line);}
 
 /* 토스트 */
 #tabMinutes .mt-toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));z-index:100;
@@ -5326,6 +5385,221 @@ function findSharedRecord_(id){
 }
 function currentSharedRecord_(){ return shared.openId ? findSharedRecord_(shared.openId) : null; }
 
+
+/* ───────────────────────── 대표님 · 본부장님 피드백 ───────────────────────── */
+var FB_PREF_KEY = 'songdo_feedback_role_v1';
+var FB_ROLE_LABEL = { ceo:'대표님', head:'본부장', other:'기타' };
+var fb = { role:'ceo', name:'', busy:false };
+function loadFbPref(){
+  try {
+    var o = JSON.parse(localStorage.getItem(FB_PREF_KEY) || 'null');
+    if (o && (o.role === 'ceo' || o.role === 'head' || o.role === 'other')){
+      fb.role = o.role;
+      fb.name = String(o.name || '').slice(0, 20);
+    } else {
+      fb.role = 'ceo'; fb.name = '';
+    }
+  } catch (e){ fb.role = 'ceo'; fb.name = ''; }
+}
+function saveFbPref(){
+  try { localStorage.setItem(FB_PREF_KEY, JSON.stringify({ role: fb.role, name: fb.name })); } catch (e){}
+}
+function fbRoleOf_(f){
+  var r = (f && f.role) || 'other';
+  return (r === 'ceo' || r === 'head' || r === 'other') ? r : 'other';
+}
+function fbLabelOf(f){
+  var r = fbRoleOf_(f);
+  if (r === 'other') return String((f && f.name) || '').trim() || '기타';
+  return FB_ROLE_LABEL[r];
+}
+function recFeedbacks_(rec){
+  var p = recPayload_(rec);
+  if (!p || !Array.isArray(p.feedbacks)) return [];
+  return p.feedbacks.filter(function(f){ return f && typeof f === 'object'; });
+}
+function fbCounts_(rec){
+  var fbs = recFeedbacks_(rec), cmt = 0, ack = 0;
+  fbs.forEach(function(f){ if (f.isAck) ack++; else cmt++; });
+  return { total: fbs.length, cmt: cmt, ack: ack };
+}
+function fbTimeFmt_(stamp){
+  var s = String(stamp || '');
+  var m = /^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})/.exec(s);
+  return m ? (m[1] + '.' + m[2] + '.' + m[3] + ' ' + m[4] + ':' + m[5]) : s;
+}
+function fbSectionHtml_(rec){
+  var fbs = recFeedbacks_(rec);
+  var acks = fbs.filter(function(f){ return !!f.isAck; });
+  var cmts = fbs.filter(function(f){ return !f.isAck; });
+  var h = '<div class="mt-fbsec" id="mtFbSec" data-fb-rec="' + esc(rec.id) + '">';
+  h += '<div class="mt-fbhead"><h4>💬 대표님 · 본부장님 피드백</h4>' +
+       '<span class="mt-fbcount' + (cmts.length ? '' : ' zero') + '" id="mtFbCount">💬 ' + cmts.length + '</span></div>';
+  h += '<div class="mt-fbpicks" role="group" aria-label="피드백 작성자 선택">';
+  ['ceo', 'head', 'other'].forEach(function(r){
+    var on = fb.role === r;
+    h += '<button type="button" class="mt-fbpick' + (on ? ' on' : '') + '" data-fb-role="' + r + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + FB_ROLE_LABEL[r] + '</button>';
+  });
+  h += '</div>';
+  h += '<input id="mtFbName" class="mt-inp mt-fbname" type="text" maxlength="20" placeholder="이름을 적어 주세요 (예: 김윤구 코치)" aria-label="작성자 이름" value="' + esc(fb.name) + '"' + (fb.role === 'other' ? '' : ' hidden') + '>';
+  h += '<textarea id="mtFbText" class="mt-inp mt-ta mt-fbta" rows="2" maxlength="500" placeholder="피드백을 짧게 남겨 주세요 (여러 줄 가능)"></textarea>';
+  h += '<div class="mt-fbrow">' +
+       '<button type="button" class="mt-fback" id="mtFbAck" data-fb-act="ack">✓ 확인했어요</button>' +
+       '<button type="button" class="mt-fbsend" id="mtFbSend" data-fb-act="send">피드백 남기기</button>' +
+       '</div>';
+  h += '<div class="mt-fbmsg" id="mtFbMsg" hidden></div>';
+  if (acks.length){
+    h += '<div class="mt-facks" id="mtFbAcks">';
+    acks.slice().reverse().forEach(function(f){
+      var r = fbRoleOf_(f);
+      h += '<span class="mt-fackchip ' + r + '">' +
+           '<span class="lbl">✓ ' + esc(fbLabelOf(f)) + ' 확인</span>' +
+           '<span class="tm">' + esc(fbTimeFmt_(f.createdAt)) + '</span>' +
+           '<button type="button" class="mt-fbx" data-fb-act="del" data-fb-id="' + esc(f.id) + '" aria-label="확인 기록 삭제">✕</button>' +
+           '</span>';
+    });
+    h += '</div>';
+  }
+  h += '<div class="mt-fblist" id="mtFbList">';
+  if (!cmts.length){
+    h += '<div class="mt-fbempty">' + (acks.length ? '✓ 확인만 남아 있어요 · 피드백도 한 줄 남겨 보세요.' : '아직 피드백이 없어요. 대표님 · 본부장님이 한 줄 남겨 주세요.') + '</div>';
+  } else {
+    cmts.slice().reverse().forEach(function(f){
+      var r = fbRoleOf_(f);
+      h += '<div class="mt-fbitem ' + r + '">' +
+           '<div class="mt-fbitem-top">' +
+             '<span class="mt-fbauth ' + r + '">' + esc(fbLabelOf(f)) + '</span>' +
+             '<span class="mt-fbtime">' + esc(fbTimeFmt_(f.createdAt)) + '</span>' +
+             '<button type="button" class="mt-fbdel" data-fb-act="del" data-fb-id="' + esc(f.id) + '" aria-label="피드백 삭제">✕</button>' +
+           '</div>' +
+           '<div class="mt-fbtext">' + esc(f.text || '') + '</div>' +
+           '</div>';
+    });
+  }
+  h += '</div></div>';
+  return h;
+}
+function fbMsg_(msg, kind){
+  var el = $('mtFbMsg');
+  if (!el){ if (msg) toast(msg, kind === 'err'); return; }
+  if (!msg){ el.hidden = true; el.textContent = ''; el.className = 'mt-fbmsg'; return; }
+  el.hidden = false;
+  el.className = 'mt-fbmsg' + (kind ? ' ' + kind : '');
+  el.textContent = msg;
+}
+function fbSetBusy_(on){
+  ['mtFbSend', 'mtFbAck'].forEach(function(id){
+    var b = $(id);
+    if (b) b.disabled = !!on;
+  });
+}
+function fbScrollTo_(){
+  try {
+    var sec = $('mtFbSec');
+    if (sec) sec.scrollIntoView({ block:'start' });
+  } catch (e){}
+}
+function fbPickRole_(role){
+  if (role !== 'ceo' && role !== 'head' && role !== 'other') return;
+  fb.role = role;
+  saveFbPref();
+  var sec = $('mtFbSec');
+  if (!sec) return;
+  $$('[data-fb-role]', sec).forEach(function(b){
+    var on = b.getAttribute('data-fb-role') === role;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+  var ni = $('mtFbName');
+  if (ni){
+    ni.hidden = (role !== 'other');
+    if (role === 'other'){ try { ni.focus(); } catch (e){} }
+  }
+}
+function fbSaveList_(rec, list){
+  var p = recPayload_(rec);
+  var np = {};
+  Object.keys(p).forEach(function(k){ np[k] = p[k]; });
+  if (list && list.length) np.feedbacks = list;
+  else delete np.feedbacks;
+  var out = { action:'saveRecord', id:rec.id, type:rec.type, date:rec.date, title:rec.title, author:rec.author, body:rec.body, payload:np };
+  return recPostWithRetry(out, true).then(function(res){
+    if (!res || res.ok !== true) throw recApiErr('server', (res && res.error) || 'save failed');
+    var saved = res.record || {};
+    if (saved.id){
+      var arr = shared.records || [];
+      for (var i = 0; i < arr.length; i++){
+        if (arr[i].id === saved.id){ arr[i] = saved; break; }
+      }
+    }
+    return saved;
+  });
+}
+function fbAfterChange_(rec){
+  renderSharedModal_(rec);
+  renderSharedList();
+  fbScrollTo_();
+}
+function fbSend_(isAck){
+  var rec = currentSharedRecord_();
+  if (!rec || fb.busy) return;
+  var role = fb.role;
+  var name = '';
+  if (role === 'other'){
+    var ni = $('mtFbName');
+    name = String(ni ? ni.value : fb.name).trim().slice(0, 20);
+    fb.name = name;
+    if (!name){ fbMsg_('기타를 고르면 이름을 적어 주세요', 'err'); if (ni){ try { ni.focus(); } catch (e){} } return; }
+  }
+  var text = '';
+  if (!isAck){
+    var ta = $('mtFbText');
+    text = String(ta ? ta.value : '').trim();
+    if (!text){ fbMsg_('피드백 내용을 적어 주세요', 'err'); if (ta){ try { ta.focus(); } catch (e){} } return; }
+  }
+  var fbs = recFeedbacks_(rec);
+  var entry = { id:'fb_' + Date.now() + '_' + Math.floor(Math.random() * 9000 + 1000), role: role, name: name,
+                text: text, createdAt: nowStampSeoul(), isAck: !!isAck };
+  fb.busy = true;
+  fbSetBusy_(true);
+  saveFbPref();
+  fbMsg_(isAck ? '✓ 확인을 남기는 중…' : '💬 피드백을 남기는 중…', '');
+  fbSaveList_(rec, fbs.concat([entry])).then(function(saved){
+    fb.busy = false;
+    fbSetBusy_(false);
+    fbAfterChange_(saved && saved.id ? saved : rec);
+    toast(isAck ? '✓ 확인 완료를 남겼어요' : '💬 피드백을 남겼어요');
+  }).catch(function(err){
+    fb.busy = false;
+    fbSetBusy_(false);
+    var code = recApiShort(err && err.apiCode ? err.apiCode : (err && err.message) || err);
+    fbMsg_('피드백을 저장하지 못했어요 — 오류 코드: ' + code + ' · 잠시 후 다시 시도해 주세요', 'err');
+    toast('피드백 저장 실패 — ' + code, true);
+  });
+}
+function fbDelete_(id){
+  var rec = currentSharedRecord_();
+  if (!rec || fb.busy) return;
+  var fbs = recFeedbacks_(rec);
+  var next = fbs.filter(function(f){ return f.id !== id; });
+  if (next.length === fbs.length) return;
+  fb.busy = true;
+  fbSetBusy_(true);
+  fbMsg_('삭제하는 중…', '');
+  fbSaveList_(rec, next).then(function(saved){
+    fb.busy = false;
+    fbSetBusy_(false);
+    fbAfterChange_(saved && saved.id ? saved : rec);
+    toast('피드백을 삭제했어요');
+  }).catch(function(err){
+    fb.busy = false;
+    fbSetBusy_(false);
+    var code = recApiShort(err && err.apiCode ? err.apiCode : (err && err.message) || err);
+    fbMsg_('피드백을 삭제하지 못했어요 — 오류 코드: ' + code, 'err');
+    toast('피드백 삭제 실패 — ' + code, true);
+  });
+}
+
 function recDetailSection_(label, text){
   return '<div class="mt-dsec"><h4>' + esc(label) + '</h4><div class="txt">' + esc(text || '—') + '</div></div>';
 }
@@ -5387,6 +5661,7 @@ function recDetailHtml_(rec){
   }
   if (!hasPayload && rec.body) h += recDetailSection_('내용', rec.body);
   h += '<div class="mt-dfoot">저장 ' + esc(rec.updated_at || rec.created_at || '') + ' · 기록 ID ' + esc(rec.id) + '</div>';
+  h += fbSectionHtml_(rec);
   h += '<div class="mt-confirm" id="mtRecConfirm" hidden>' +
        '<b>이 기록을 삭제할까요?</b> 삭제하면 공유 기록함에서 완전히 빠지고 되돌릴 수 없어요.' +
        '<div class="mt-confirm-btns">' +
@@ -5440,6 +5715,9 @@ function renderSharedList(){
       if (p.category) meta += '<span>🏷️ ' + esc(p.category) + '</span>';
       if (p.followup) meta += '<span>🔔 후속 확인</span>';
     }
+    var fc = fbCounts_(rec);
+    if (fc.cmt) meta += '<span class="mt-rc-fb cmt">💬 ' + fc.cmt + '</span>';
+    if (fc.ack) meta += '<span class="mt-rc-fb ack">✓ 확인</span>';
     var preview = isMin ? (p.discuss || p.decisions || rec.body || '') : (p.content || rec.body || '');
     preview = firstLineText_(preview, 140);
     h += '<button type="button" class="mt-rcard" data-rec-id="' + esc(rec.id) + '">' +
@@ -5534,8 +5812,13 @@ function onCloudSave(){
     return;
   }
   var cp = buildCloudPayload_();
-  var out = { action:'saveRecord', type:cp.type, date:cp.date, title:cp.title, author:cp.author, body:cp.body, payload:cp.payload };
   var sid = state.sharedIds[type];
+  if (sid){
+    var exRec = findSharedRecord_(sid);
+    var exFb = exRec ? recFeedbacks_(exRec) : [];
+    if (exFb.length) cp.payload.feedbacks = exFb;
+  }
+  var out = { action:'saveRecord', type:cp.type, date:cp.date, title:cp.title, author:cp.author, body:cp.body, payload:cp.payload };
   if (sid) out.id = sid;
   E.cloudSave.disabled = true;
   E.cloudSave.textContent = '☁️ 저장 중…';
@@ -5639,6 +5922,7 @@ function onRecDelYes(){
 /* ───────────────────────── 초기화 ───────────────────────── */
 function init(){
   cacheEls();
+  loadFbPref();
   fillAll();
   renderHist();
 
@@ -5716,11 +6000,27 @@ function init(){
   E.recDel.addEventListener('click', onRecDelClick);
   E.sharedModalBody.addEventListener('click', function(e){
     if (!e.target) return;
+    var fbBtn = e.target.closest ? e.target.closest('[data-fb-act],[data-fb-role]') : null;
+    if (fbBtn){
+      var role = fbBtn.getAttribute('data-fb-role');
+      if (role){ fbPickRole_(role); return; }
+      var act = fbBtn.getAttribute('data-fb-act');
+      if (act === 'send'){ fbSend_(false); return; }
+      if (act === 'ack'){ fbSend_(true); return; }
+      if (act === 'del'){ fbDelete_(fbBtn.getAttribute('data-fb-id')); return; }
+      return;
+    }
     if (e.target.id === 'mtRecDelCancel'){
       var box = $('mtRecConfirm'); if (box) box.hidden = true;
     } else if (e.target.id === 'mtRecDelYes'){
       onRecDelYes();
     }
+  });
+  E.sharedModalBody.addEventListener('input', function(e){
+    if (e.target && e.target.id === 'mtFbName'){ fb.name = String(e.target.value || '').slice(0, 20); }
+  });
+  E.sharedModalBody.addEventListener('change', function(e){
+    if (e.target && e.target.id === 'mtFbName'){ fb.name = String(e.target.value || '').slice(0, 20); saveFbPref(); }
   });
   document.addEventListener('tabs:change', function(e){
     if (e && e.detail && e.detail.name === 'minutes' && !shared.loaded && !shared.loading) loadSharedRecords();
@@ -5748,6 +6048,8 @@ function init(){
     exportBytes: function(kind){ return exportPdf(kind); },
     buildText: function(type){ return type === 'incident' ? incidentText() : minutesText(); },
     sharedRecords: function(){ return (shared.records || []).slice(); },
+    feedbacksOf: function(id){ var r = findSharedRecord_(id); return r ? recFeedbacks_(r) : []; },
+    fbPref: function(){ return { role: fb.role, name: fb.name }; },
     sharedState: function(){ return { loaded:shared.loaded, loading:!!shared.loading, filter:shared.filter, error:shared.error, openId:shared.openId, count:(shared.records || []).length }; },
     loadShared: function(){ return loadSharedRecords(true); },
     openShared: openSharedModal,
