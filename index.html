@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B162C">
+<meta name="format-detection" content="telephone=no">
+<title>이동국FC 체크리스트</title>
+<style>
+:root{--navy:#0B162C;--navy2:#152A4D;--gold:#E8B94B;--orange:#FD3801;--bg:#EDF1F7;--ink:#111827;--sub:#4C596F;--line:#D3DCE9;}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:'Pretendard','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic','SamsungOne Korea',sans-serif;
+  word-break:keep-all;line-height:1.4;-webkit-font-smoothing:antialiased;}
+#app{position:relative;max-width:440px;margin:0 auto;min-height:100vh;background:var(--bg);padding-bottom:calc(28px + env(safe-area-inset-bottom));}
+.hero{position:relative;background:var(--navy);color:#fff;padding:calc(22px + env(safe-area-inset-top)) 20px 24px;}
+.hero::after{content:'';position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,var(--gold) 0 56%,var(--orange) 56% 100%);}
+.kicker{font-size:12px;font-weight:800;color:var(--gold);letter-spacing:.04em;}
+.hero h1{margin:5px 0 6px;font-size:24px;line-height:1.2;font-weight:900;letter-spacing:-.025em;color:#fff;}
+.hero .sub{font-size:13px;font-weight:600;color:#B9C7DD;}
+main{padding:18px 16px 0;}
+.card{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:18px 16px;margin-bottom:12px;box-shadow:0 4px 14px rgba(11,22,44,.06);}
+.card .badge{flex:0 0 auto;width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;letter-spacing:-.02em;}
+.card.songdo .badge{background:var(--navy);color:var(--gold);}
+.card.gimpo .badge{background:#E7ECF4;color:#8A97AB;}
+.card .tt{font-size:17px;font-weight:900;letter-spacing:-.02em;}
+.card .dd{font-size:12.5px;font-weight:600;color:var(--sub);margin-top:2px;}
+.card .arrow{margin-left:auto;font-size:22px;font-weight:900;color:var(--navy2);flex:0 0 auto;}
+.card.disabled{cursor:default;background:#F7F9FC;}
+.card.disabled .tt{color:#7B889C;}
+.card.disabled .arrow{color:#B5BFCd;font-size:12px;font-weight:800;}
+.note{font-size:12px;font-weight:600;color:var(--sub);padding:6px 4px 0;}
+</style>
+</head>
+<body>
+<div id="app">
+  <header class="hero">
+    <div class="kicker">LEE DONG GOOK FC · STAFF</div>
+    <h1>이동국FC 체크리스트</h1>
+    <div class="sub">코치 · 데스크 업무 체크리스트 — 센터를 선택해 주세요</div>
+  </header>
+  <main>
+    <a class="card songdo" href="songdo/">
+      <span class="badge">송도</span>
+      <span>
+        <span class="tt">송도센터 체크리스트</span>
+        <span class="dd">오픈 점검 · 수시 업무 · 1시간 순회 · 마감 점검</span>
+      </span>
+      <span class="arrow">›</span>
+    </a>
+    <a class="card gimpo disabled" href="gimpo/" aria-disabled="true">
+      <span class="badge">김포</span>
+      <span>
+        <span class="tt">김포센터 체크리스트</span>
+        <span class="dd">준비 중입니다</span>
+      </span>
+      <span class="arrow">준비 중</span>
+    </a>
+    <p class="note">체크하는 즉시 센터 구글 시트에 실시간으로 저장됩니다.</p>
+  </main>
+</div>
+</body>
+</html>
