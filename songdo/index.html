@@ -3367,7 +3367,7 @@ function compressPhotoFile(file, ok, fail){
 /* ── 구장 사진 프리셋 선택 UI ── */
 function refreshPresetUI(){
   var custom = !!photoImg;
-  $$('#tabNotice .ppreset').forEach(function(btn){
+  $$('.ppreset').forEach(function(btn){
     var idx = parseInt(btn.getAttribute('data-preset'), 10) || 0;
     var on = !custom && idx === activePreset;
     btn.classList.toggle('on', on);
@@ -3405,7 +3405,7 @@ function selectPreset(idx, persist){
     });
   }
 }
-$$('#tabNotice .ppreset').forEach(function(btn){
+$$('.ppreset').forEach(function(btn){
   btn.addEventListener('click', function(){
     selectPreset(parseInt(btn.getAttribute('data-preset'), 10) || 0, true);
   });
