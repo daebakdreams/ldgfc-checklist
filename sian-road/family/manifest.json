@@ -1,0 +1,27 @@
+{
+  "name": "시안 로드 가족 (SIAN ROAD)",
+  "short_name": "시안로드 가족",
+  "description": "시안이의 훈련·경기 기록을 보고 응원 한마디를 남겨요",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0d1b36",
+  "background_color": "#0d1b36",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
